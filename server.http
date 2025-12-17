@@ -1,0 +1,44 @@
+POST http://localhost:3000/api/register
+Content-Type: application/json
+
+{
+  "username": "raj",
+  "email": "raj@gmail.com",
+  "password": "raj@123"
+}
+
+
+###
+
+POST http://localhost:3000/api/login
+Content-Type: application/json
+
+{
+  "email": "raj@gmail.com",
+  "password": "raj@123"
+}
+
+###
+
+POST http://localhost:3000/api/snippets
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc2NTk2ODE1N30.jHdKVf9TElOodMjAk59fCq4-rPUPZN3QCtEgDcTteEI
+
+{
+  "title": "Hello JS",
+  "code": "console.log('Hello World')",
+  "language": "JavaScript",
+  "is_public": true
+}
+
+###
+
+GET http://localhost:3000/api/snippets
+
+###
+
+GET http://localhost:3000/api/snippets/me
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc2NTk2ODE1N30.jHdKVf9TElOodMjAk59fCq4-rPUPZN3QCtEgDcTteEI
+###
+
+GET http://localhost:3000/api/users
